@@ -1,46 +1,89 @@
-# Getting Started with Create React App
+# z/OS アセンブリ解析ツール
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Reactベースのz/OSアセンブリソース解析ツールです。アセンブリソースを入力すると、制御フロー図、シンボル一覧、オペコード一覧を自動生成します。
 
-## Available Scripts
+## 機能
 
-In the project directory, you can run:
+- **アセンブリソースパーサー**: z/OSアセンブリソースを解析し、ラベル、オペコード、オペランドを抽出
+- **制御フロー図**: 分岐命令を追跡し、プログラムの制御フローを視覚化
+- **シンボル一覧**: 定義されているすべてのシンボル（ラベル）とその参照箇所を表示
+- **オペコード一覧**: 使用されているすべてのオペコードとその使用回数、使用箇所を表示
 
-### `npm start`
+## ディレクトリ構成
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```
+src/
+├── components/          # UIコンポーネント
+│   ├── SourceEditor/   # ソースコードエディタ
+│   ├── FlowChart/      # 制御フロー図
+│   ├── SymbolList/     # シンボル一覧
+│   └── OpcodeList/     # オペコード一覧
+├── hooks/              # カスタムフック
+│   └── useAssemblyParser.ts
+├── types/              # TypeScript型定義
+│   └── index.ts
+├── utils/              # ユーティリティ関数
+│   ├── parser.ts       # アセンブリパーサー
+│   ├── flowAnalyzer.ts # 制御フロー分析
+│   └── assemblerTypes.ts # アセンブリ言語の定数定義
+├── App.tsx             # メインアプリケーション
+└── index.tsx           # エントリーポイント
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 使用方法
 
-### `npm test`
+### インストール
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+```
 
-### `npm run build`
+### 開発サーバーの起動
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+ブラウザで [http://localhost:3000](http://localhost:3000) を開きます。
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### ビルド
 
-### `npm run eject`
+```bash
+npm run build
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## サポートされている機能
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### パーサー機能
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- ラベル（シンボル）の抽出
+- オペコードの認識
+- オペランドの解析
+- コメントの処理
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### 制御フロー分析
 
-## Learn More
+- 分岐命令の検出（B, BC, BR, BAL, など）
+- 無条件分岐と条件分岐の区別
+- ラベルへのジャンプの追跡
+- ノード間の接続関係の生成
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### サポートされているオペコード
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+主要なz/OSアセンブリオペコードをサポートしています：
+
+- **分岐命令**: B, BC, BCR, BE, BR, BAL, BRAS, など
+- **算術演算**: A, AR, AH, S, SR, M, D, など
+- **論理演算**: AND, OR, X, XR
+- **データ移動**: L, LR, ST, STC, MVC
+- **システム命令**: SVC, EX
+
+## 技術スタック
+
+- React 19.2.3
+- TypeScript 4.9.5
+- CSS3
+
+## ライセンス
+
+このプロジェクトはMITライセンスの下で公開されています。

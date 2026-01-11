@@ -1,0 +1,82 @@
+.source-editor {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.source-editor-header {
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  border-radius: 4px 4px 0 0;
+}
+
+.source-editor-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.source-editor-container {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.source-editor-line-numbers {
+  padding: 12px 8px 12px 12px;
+  background: #f8f8f8;
+  border-right: 1px solid #e8e8e8;
+  text-align: right;
+  user-select: none;
+  overflow: hidden;
+  flex-shrink: 0;
+  min-width: 60px;
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #666;
+}
+
+.source-editor-line-number {
+  padding-right: 8px;
+  min-height: 19.5px;
+  transition: background-color 0.2s;
+}
+
+.source-editor-line-number.selected {
+  background-color: #e6f7ff;
+  color: #1890ff;
+  font-weight: 600;
+}
+
+.source-editor-textarea {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #333;
+  background: #fff;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  white-space: pre;
+  tab-size: 8;
+}
+
+.source-editor-textarea:focus {
+  background: #fafafa;
+}
+
+.source-editor-textarea::placeholder {
+  color: #999;
+}

@@ -1,0 +1,122 @@
+.storage-list {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.storage-list-header {
+    padding: 8px 12px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.storage-list-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.storage-list-count {
+    font-size: 12px;
+    color: #666;
+    background: #e8e8e8;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+
+.storage-list-content {
+    flex: 1;
+    overflow: auto;
+}
+
+.storage-list-empty {
+    padding: 24px;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+}
+
+.storage-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.storage-table thead {
+    background: #fafafa;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.storage-table th {
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #666;
+    border-bottom: 2px solid #ddd;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.storage-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.storage-table tbody tr {
+    cursor: pointer;
+}
+
+.storage-table tbody tr:hover {
+    background: #f8f8f8;
+}
+
+.storage-table tbody tr.selected {
+    background: #e6f7ff;
+}
+
+.storage-label {
+    font-weight: 600;
+    color: #1890ff;
+    font-family: 'Courier New', monospace;
+    min-width: 100px;
+}
+
+.storage-type {
+    font-family: 'Courier New', monospace;
+    color: #722ed1;
+    font-weight: 600;
+    min-width: 40px;
+}
+
+.storage-definition {
+    font-family: 'Courier New', monospace;
+    color: #666;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.storage-length {
+    font-family: 'Courier New', monospace;
+    color: #52c41a;
+    min-width: 80px;
+    text-align: right;
+}
+
+.storage-line {
+    font-family: 'Courier New', monospace;
+    color: #666;
+    text-align: right;
+    min-width: 50px;
+}

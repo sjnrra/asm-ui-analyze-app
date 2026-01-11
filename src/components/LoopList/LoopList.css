@@ -1,0 +1,188 @@
+.loop-list {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.loop-list-header {
+    padding: 8px 12px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.loop-list-header h3 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.loop-list-count {
+    font-size: 12px;
+    color: #666;
+    background: #e8e8e8;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+
+.loop-list-content {
+    flex: 1;
+    overflow: auto;
+}
+
+.loop-list-empty {
+    padding: 24px;
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+}
+
+.loop-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.loop-table thead {
+    background: #fafafa;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.loop-table th {
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #666;
+    border-bottom: 2px solid #ddd;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.loop-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.loop-table tbody tr {
+    cursor: pointer;
+}
+
+.loop-table tbody tr:hover {
+    background: #f8f8f8;
+}
+
+.loop-table tbody tr.selected {
+    background: #e6f7ff;
+}
+
+.loop-start,
+.loop-end {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+    color: #1890ff;
+    text-align: right;
+    min-width: 60px;
+}
+
+.loop-start-label,
+.loop-end-label {
+    font-family: 'Courier New', monospace;
+    color: #666;
+    min-width: 100px;
+}
+
+.loop-type {
+    min-width: 100px;
+}
+
+.loop-type-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.loop-type-while {
+    background: #e6f7ff;
+    color: #1890ff;
+}
+
+.loop-type-do-while {
+    background: #fff7e6;
+    color: #fa8c16;
+}
+
+.loop-type-for {
+    background: #f6ffed;
+    color: #52c41a;
+}
+
+.loop-type-unknown {
+    background: #f5f5f5;
+    color: #8c8c8c;
+}
+
+.loop-type-count-based {
+    background: #fff0f6;
+    color: #eb2f96;
+}
+
+.loop-type-index-based {
+    background: #f0f5ff;
+    color: #2f54eb;
+}
+
+.loop-opcode {
+    min-width: 80px;
+}
+
+.loop-opcode-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    background: #f0f0f0;
+    color: #333;
+}
+
+.loop-counter {
+    min-width: 120px;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+}
+
+.loop-register {
+    color: #1890ff;
+    font-weight: 600;
+}
+
+.loop-condition {
+    color: #52c41a;
+}
+
+.loop-description {
+    min-width: 200px;
+    max-width: 300px;
+    font-size: 11px;
+    color: #666;
+}
+
+.loop-desc-text {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

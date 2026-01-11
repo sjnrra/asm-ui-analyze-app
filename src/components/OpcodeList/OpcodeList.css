@@ -1,0 +1,164 @@
+.opcode-list {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.opcode-list-header {
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.opcode-list-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.opcode-count {
+  font-size: 12px;
+  color: #666;
+  background: #e8e8e8;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.opcode-list-content {
+  flex: 1;
+  overflow: auto;
+}
+
+.opcode-list-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+}
+
+.opcode-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.opcode-table thead {
+  background: #fafafa;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.opcode-table th {
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #666;
+  border-bottom: 2px solid #e8e8e8;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.opcode-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.opcode-row {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.opcode-row:hover {
+  background-color: #f5f5f5;
+}
+
+.opcode-row.selected {
+  background-color: #e6f7ff;
+}
+
+.opcode-name {
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-weight: 600;
+  color: #1890ff;
+}
+
+.opcode-category {
+  padding: 4px 0;
+}
+
+.opcode-description {
+  color: #595959;
+  font-size: 12px;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.category-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.category-branch {
+  background-color: #faad14;
+}
+
+.category-arithmetic {
+  background-color: #52c41a;
+}
+
+.category-logical {
+  background-color: #1890ff;
+}
+
+.category-data-movement {
+  background-color: #722ed1;
+}
+
+.category-control {
+  background-color: #eb2f96;
+}
+
+.category-system {
+  background-color: #f5222d;
+}
+
+.category-other {
+  background-color: #8c8c8c;
+}
+
+.category-unknown {
+  background-color: #ff4d4f;
+}
+
+.opcode-count-cell {
+  text-align: right;
+  color: #666;
+  font-weight: 500;
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+}
+
+.opcode-lines {
+  font-family: 'Courier New', 'Monaco', 'Consolas', monospace;
+  font-size: 12px;
+  color: #666;
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
